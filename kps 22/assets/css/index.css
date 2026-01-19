@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Quicksand:wght@500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* KPS Kids Palette - Warm, Trustworthy, Playful yet Professional */
+  
+  /* Primary: Red (from Logo) */
+  --primary: 0 75% 45%;
+  --primary-foreground: 0 0% 100%;
+  
+  /* Secondary: Soft Yellow/Pastel Orange (Warmth, Energy, Kids) */
+  --secondary: 35 90% 65%;
+  --secondary-foreground: 220 60% 20%;
+  
+  /* Accent: Fresh Green (Growth, Nature) */
+  --accent: 140 50% 45%;
+  --accent-foreground: 0 0% 100%;
+  
+  /* Neutrals */
+  --background: 0 0% 100%;
+  --foreground: 222 47% 11%;
+  
+  --muted: 210 40% 96.1%;
+  --muted-foreground: 215.4 16.3% 46.9%;
+  
+  --popover: 0 0% 100%;
+  --popover-foreground: 222 47% 11%;
+  
+  --card: 0 0% 100%;
+  --card-foreground: 222 47% 11%;
+  
+  --border: 214.3 31.8% 91.4%;
+  --input: 214.3 31.8% 91.4%;
+  
+  --destructive: 0 84.2% 60.2%;
+  --destructive-foreground: 210 40% 98%;
+  
+  --ring: 0 75% 45%;
+  
+  --radius: 1rem;
+  
+  /* Custom Font Variables */
+  --font-heading: 'Quicksand', sans-serif;
+  --font-body: 'Inter', sans-serif;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading tracking-tight;
+  }
+}
+
+/* Custom Utility Classes for Polish */
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  
+  .glass-card {
+    @apply bg-white/80 backdrop-blur-md border border-white/20 shadow-xl;
+  }
+  
+  .section-padding {
+    @apply py-16 md:py-24;
+  }
+  
+  .container-width {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+}
